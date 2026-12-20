@@ -10,3 +10,15 @@ function listerJoueurs(PDO $pdo): array
 
     return $requete->fetchAll();
 }
+
+function trouverJoueurParId(PDO $pdo, int $idJoueur): array|false
+{
+    $requete = $pdo->prepare(
+        'SELECT id_joueur, prenom, nom, date_naissance, nationalite, poste, photo, est_effectif_actuel
+         FROM joueur
+         WHERE id_joueur = :id_joueur'
+    );
+    $requete->execute(['id_joueur' => $idJoueur]);
+
+    return $requete->fetch();
+}
