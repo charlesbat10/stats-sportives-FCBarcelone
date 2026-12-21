@@ -3,8 +3,10 @@
 <head>
     <meta charset="utf-8">
     <title>Résultats du FC Barcelone 24/25</title>
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <main>
     <h1>Matchs 24/25 (<?= count($matchs) ?>)</h1>
     <table>
         <thead>
@@ -23,5 +25,6 @@
             <?php endforeach; ?>
         </tbody>
     </table>
+    </main>
 </body>
 </html>

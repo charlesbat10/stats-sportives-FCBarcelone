@@ -1,0 +1,51 @@
+:root {
+    --bleu-barca: #004d98;
+    --grenat-barca: #a50044;
+    --gris-clair: #f4f4f6;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+    margin: 0;
+    background: var(--gris-clair);
+    color: #1a1a1a;
+}
+
+main {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+h1 {
+    color: var(--bleu-barca);
+}
+
+a {
+    color: var(--grenat-barca);
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+}
+
+th {
+    background: var(--bleu-barca);
+    color: white;
+    text-align: left;
+}
+
+th, td {
+    padding: 0.6rem 0.8rem;
+}
+
+tbody tr:nth-child(even) {
+    background: var(--gris-clair);
+}
