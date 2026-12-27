@@ -10,6 +10,7 @@
     <main>
     <a href="index.php">Retour à l'effectif</a>
     <h1><?= htmlspecialchars($joueur['prenom'] . ' ' . $joueur['nom']) ?></h1>
+    <img class="photo-joueur" src="<?= htmlspecialchars($joueur['photo']) ?>" alt="Photo de <?= htmlspecialchars($joueur['prenom'] . ' ' . $joueur['nom']) ?>">
     <ul>
         <li>Poste : <?= htmlspecialchars($joueur['poste']) ?></li>
         <li>Nationalité : <?= htmlspecialchars($joueur['nationalite']) ?></li>
