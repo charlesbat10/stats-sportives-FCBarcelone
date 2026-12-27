@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <?php require __DIR__ . '/navigation.php'; ?>
     <main>
         <h1>Joueurs (<?= count($joueurs) ?>)</h1>
         <table>

@@ -49,3 +49,14 @@ th, td {
 tbody tr:nth-child(even) {
     background: var(--gris-clair);
 }
+
+nav {
+    background: var(--bleu-barca);
+    padding: 0.8rem 1rem;
+}
+
+nav a {
+    color: white;
+    font-weight: 600;
+    margin-right: 1.5rem;
+}

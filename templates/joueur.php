@@ -6,6 +6,7 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <?php require __DIR__ . '/navigation.php'; ?>
     <main>
     <a href="index.php">Retour à l'effectif</a>
     <h1><?= htmlspecialchars($joueur['prenom'] . ' ' . $joueur['nom']) ?></h1>
